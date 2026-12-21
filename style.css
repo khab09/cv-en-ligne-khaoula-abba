@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.5;
+  padding: 20px;
+}
+
+.cv-page {
+  max-width: 820px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 36px 40px;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+.cv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 2px solid #1e3a5f;
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+}
+
+.header-info h1 {
+  font-size: 28px;
+  color: #1e3a5f;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #555;
+  margin: 4px 0 10px;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 14px;
+  color: #333;
+}
+
+.contact-list a {
+  color: #1e3a5f;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+.header-photo img {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.cv-section {
+  margin-bottom: 22px;
+}
+
+.cv-section h2 {
+  font-size: 16px;
+  color: #1e3a5f;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+  letter-spacing: 0.4px;
+}
+
+.cv-section p {
+  font-size: 14.5px;
+}
+
+.item {
+  margin-bottom: 14px;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.item-header h3,
+.edu-item h3 {
+  font-size: 15px;
+  color: #111;
+}
+
+.date {
+  font-size: 13.5px;
+  color: #1e3a5f;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.edu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.edu-place {
+  font-size: 14px;
+  color: #444;
+}
+
+.plain-list {
+  list-style: none;
+  font-size: 14px;
+}
+
+.plain-list li {
+  margin-bottom: 3px;
+}
+
+.bullet-item {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+
+
+
+footer h2 {
+  font-size: 16px;
+  color: #1e3a5f;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+  letter-spacing: 0.4px;
+}
+
+
+footer a {
+  color: #1e3a5f;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+footer a:hover {
+  text-decoration: underline;
+}
